@@ -1,0 +1,17 @@
+# Credentials — never commit
+.env
+token.json
+credentials.json
+
+# Runtime
+logs/
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Test & tooling cache
+.pytest_cache/
+.coverage
